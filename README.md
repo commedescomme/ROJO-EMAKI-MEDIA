@@ -1,0 +1,2 @@
+# ROJO-EMAKI-MEDIA
+Media assets for ROJO EMAKI
